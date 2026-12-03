@@ -1,6 +1,6 @@
 {
     "name": "uptime-kuma",
-    "version": "2.5.13",
+    "version": "2.5.13-rtsp",
     "license": "MIT",
     "repository": {
         "type": "git",
